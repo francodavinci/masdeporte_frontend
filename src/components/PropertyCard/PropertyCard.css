@@ -1,0 +1,153 @@
+.r-card {
+    gap: 1rem;
+    padding: 1.5rem;
+    border-radius: 15px;
+    max-width: 280px;
+    min-width: 280px;
+    margin: auto;
+    transition: all 300ms ease-in;
+    position: relative;
+    z-index: 0;
+    background: white;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #f0f0f0;
+  }
+  
+  .r-card>svg{
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    z-index: 1;
+  }
+  
+  .r-card > img {
+    width: 100%;
+    height: 180px;
+    border-radius: 12px;
+    object-fit: cover;
+    background-color: #f8f9fa;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Contenedor del contenido */
+  .card-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  /* Estilos para el título - FORZAR TEXTO COMPLETO */
+  .card-title {
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+    color: #1a1a1a !important;
+    line-height: 1.3 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    /* FORZAR TEXTO COMPLETO */
+    white-space: normal !important;
+    word-wrap: break-word !important;
+    overflow-wrap: break-word !important;
+    word-break: break-word !important;
+    /* Ajustar altura automáticamente */
+    min-height: auto !important;
+    max-height: none !important;
+    /* Eliminar cualquier truncado */
+    text-overflow: unset !important;
+    overflow: visible !important;
+    /* Asegurar que el texto se muestre */
+    display: block !important;
+  }
+  
+  /* Estilos para la categoría */
+  .card-category {
+    font-size: 0.9rem;
+    color: #666;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+    /* Permitir que el texto se muestre completo */
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    /* Ajustar altura automáticamente */
+    min-height: auto;
+    max-height: none;
+    text-transform: capitalize;
+  }
+  
+  /* Mantener compatibilidad con los selectores antiguos */
+  .r-card > :nth-child(3) {
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+    color: #1a1a1a !important;
+    line-height: 1.3 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    white-space: normal !important;
+    word-wrap: break-word !important;
+    overflow-wrap: break-word !important;
+    word-break: break-word !important;
+    min-height: auto !important;
+    max-height: none !important;
+    text-overflow: unset !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+  
+  .r-card > :nth-child(4) {
+    font-size: 0.9rem;
+    color: #666;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    min-height: auto;
+    max-height: none;
+  }
+  
+  .r-card:hover {
+    scale: 1.02;
+    cursor: pointer;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(136, 160, 255, 0.08) 100%
+    );
+    box-shadow: 0 8px 30px rgba(136, 160, 255, 0.25);
+    transform: translateY(-2px);
+  }
+  
+  /* Responsive para pantallas pequeñas */
+  @media (max-width: 768px) {
+    .r-card {
+      max-width: 250px;
+      min-width: 250px;
+      padding: 1rem;
+    }
+    
+    .r-card > img {
+      height: 150px;
+    }
+    
+    .card-title {
+      font-size: 1rem !important;
+    }
+    
+    .card-category {
+      font-size: 0.85rem;
+    }
+    
+    .r-card > :nth-child(3) {
+      font-size: 1rem !important;
+    }
+    
+    .r-card > :nth-child(4) {
+      font-size: 0.85rem;
+    }
+  }

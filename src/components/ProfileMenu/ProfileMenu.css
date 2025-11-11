@@ -1,0 +1,110 @@
+.profile-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.profile-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #007bff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.profile-avatar:hover {
+  background: #0056b3;
+  border-color: #e3f2fd;
+  transform: scale(1.05);
+}
+
+.avatar-icon {
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.menu-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 200px;
+  z-index: 1000;
+  overflow: hidden;
+  animation: slideDown 0.2s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.menu-item {
+  padding: 12px 16px;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-size: 14px;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item:hover {
+  background: #f8f9fa;
+}
+
+.menu-item.logout {
+  color: #dc3545;
+  border-top: 1px solid #f5f5f5;
+}
+
+.menu-item.logout:hover {
+  background: #ffebee;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-avatar {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .avatar-icon {
+    font-size: 16px;
+  }
+  
+  .menu-dropdown {
+    min-width: 180px;
+    right: -10px;
+  }
+  
+  .menu-item {
+    padding: 14px 16px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu-dropdown {
+    min-width: 160px;
+    right: -20px;
+  }
+} 

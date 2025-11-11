@@ -1,0 +1,183 @@
+.payments-page-container {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.payments-header {
+  margin-bottom: 30px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 15px;
+}
+
+.payments-header h2 {
+  color: #333;
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.payments-main {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px;
+}
+
+.mercadopago-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 30px;
+  gap: 20px;
+  border: 2px solid #e3f2fd;
+  transition: border 0.3s, background 0.3s;
+}
+
+.mercadopago-section.connected {
+  border: 2px solid #28a745;
+  background: #f6fff8;
+}
+
+.mp-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.mp-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #e3f2fd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: #4a90e2;
+  transition: background 0.3s, color 0.3s;
+}
+
+.mp-icon.connected {
+  background: #e6f4ea;
+  color: #28a745;
+}
+
+.mp-details h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.mp-details p {
+  margin: 5px 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.success-message {
+  color: #28a745;
+  font-weight: 500;
+  margin: 5px 0 0 0;
+}
+
+.loading-message {
+  color: #888;
+  font-style: italic;
+}
+
+.mp-status-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.mp-status-badge.verified {
+  background-color: #e6f4ea;
+  color: #1e7e34;
+}
+
+.mp-status-badge.pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.mp-status-badge.rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.mp-status-badge.active {
+  background: #e6f4ea;
+  color: #28a745;
+  font-weight: bold;
+  margin-top: 8px;
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 1rem;
+}
+
+.mp-connect-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #4a90e2;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mp-connect-btn:hover {
+  background-color: #357abd;
+}
+
+.mp-connect-btn.connected {
+  background-color: #28a745;
+  color: white;
+  cursor: default;
+}
+
+.mp-connect-btn.disconnect {
+  background-color: #dc3545;
+  color: white;
+}
+
+.mp-connect-btn.disconnect:hover {
+  background-color: #b52a37;
+}
+
+.payments-list-placeholder {
+  margin-top: 40px;
+  text-align: center;
+  color: #888;
+}
+
+.payments-list-placeholder h4 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .payments-main {
+    padding: 20px 5px;
+  }
+  .mercadopago-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  .mp-connect-btn {
+    width: 100%;
+  }
+} 

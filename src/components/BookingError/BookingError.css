@@ -1,0 +1,70 @@
+/* src/pages/BookingError/BookingError.css */
+.booking-error-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+    padding: 2rem;
+    text-align: center;
+    background-color: #f8f9fa;
+  }
+  
+  .error-icon {
+    width: 80px;
+    height: 80px;
+    background-color: #dc3545;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    margin-bottom: 2rem;
+    animation: shake 0.5s ease-in-out;
+  }
+  
+  .booking-error-container h1 {
+    color: #dc3545;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+  }
+  
+  .booking-error-container p {
+    color: #6c757d;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+  }
+  
+  .booking-error-container .btn {
+    margin-top: 2rem;
+    padding: 0.75rem 2rem;
+    font-size: 1.1rem;
+  }
+  
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .booking-error-container {
+      padding: 1rem;
+    }
+  
+    .error-icon {
+      width: 60px;
+      height: 60px;
+      font-size: 30px;
+    }
+  
+    .booking-error-container h1 {
+      font-size: 1.5rem;
+    }
+  
+    .booking-error-container p {
+      font-size: 1rem;
+    }
+  }

@@ -1,0 +1,21 @@
+.form-step {
+    margin-bottom: 2rem;
+  }
+  
+  .form-step h3 {
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+  }
+  
+  .form-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  @media (max-width: 640px) {
+    .form-step h3 {
+      font-size: 1.2rem;
+    }
+  }

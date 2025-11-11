@@ -1,0 +1,57 @@
+.time-slot-selector {
+  width: 100%;
+}
+
+.time-slots-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+.time-slot-button {
+  padding: 0.75rem 1rem;
+  border: 2px solid #dee2e6;
+  border-radius: 6px;
+  background-color: white;
+  color: #495057;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.time-slot-button:hover {
+  border-color: #007bff;
+  background-color: #f8f9fa;
+  transform: translateY(-1px);
+}
+
+.time-slot-button.selected {
+  background-color: #007bff;
+  border-color: #007bff;
+  color: white;
+}
+
+.time-slot-button.selected:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+.no-slots-message {
+  color: #6c757d;
+  font-style: italic;
+  text-align: center;
+  padding: 1rem;
+  margin: 0;
+}
+
+@media (max-width: 576px) {
+  .time-slots-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .time-slot-button {
+    padding: 1rem;
+    font-size: 1rem;
+  }
+}

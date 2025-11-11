@@ -1,0 +1,228 @@
+/* FAQ Footer Styles */
+.faq-footer-container {
+    background-color: #f8f9fa;
+    border-top: 1px solid #e9ecef;
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .faq-footer-header {
+    text-align: center;
+    margin-bottom: 25px;
+  }
+  
+  .faq-footer-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+  }
+  
+  .faq-footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .faq-footer-item {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+  
+  .faq-footer-item:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .faq-footer-question {
+    width: 100%;
+    background: #f8f9fa;
+    border: none;
+    padding: 15px 20px;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+  }
+  
+  .faq-footer-question:hover {
+    background: #e9ecef;
+  }
+  
+  .faq-footer-question-text {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+    flex: 1;
+    margin-right: 15px;
+  }
+  
+  .faq-footer-icon {
+    font-size: 0.7rem;
+    color: #666;
+    transition: transform 0.3s ease;
+  }
+  
+  .faq-footer-icon.expanded {
+    transform: rotate(180deg);
+  }
+  
+  .faq-footer-answer {
+    background: white;
+    padding: 15px 20px;
+    border-top: 1px solid #e9ecef;
+    animation: slideDown 0.3s ease;
+  }
+  
+  .faq-footer-answer p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.5;
+  }
+  
+  .faq-footer-show-more {
+    background: transparent;
+    border: 2px solid #FF6B35;
+    color: #FF6B35;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    margin: 10px 0;
+  }
+  
+  .faq-footer-show-more:hover {
+    background: #FF6B35;
+    color: white;
+  }
+  
+  .faq-footer-show-more-icon {
+    font-size: 0.8rem;
+    transition: transform 0.3s ease;
+  }
+  
+  .faq-footer-contact {
+    background: linear-gradient(135deg, #FF6B35, #e55a2b);
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 15px;
+  }
+  
+  .faq-footer-contact-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0 0 10px 0;
+  }
+  
+  .faq-footer-contact-text {
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.5;
+  }
+  
+  .faq-footer-email-link {
+    color: #fff3cd;
+    text-decoration: underline;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .faq-footer-email-link:hover {
+    color: white;
+  }
+  
+  /* Animations */
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .faq-footer-container {
+      padding: 20px 15px;
+    }
+    
+    .faq-footer-title {
+      font-size: 1.5rem;
+    }
+    
+    .faq-footer-question {
+      padding: 12px 15px;
+    }
+    
+    .faq-footer-question-text {
+      font-size: 0.95rem;
+    }
+    
+    .faq-footer-answer {
+      padding: 12px 15px;
+    }
+    
+    .faq-footer-answer p {
+      font-size: 0.9rem;
+    }
+    
+    .faq-footer-contact {
+      padding: 15px;
+    }
+    
+    .faq-footer-contact-title {
+      font-size: 1.1rem;
+    }
+    
+    .faq-footer-contact-text {
+      font-size: 0.95rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .faq-footer-container {
+      padding: 15px 10px;
+    }
+    
+    .faq-footer-title {
+      font-size: 1.3rem;
+    }
+    
+    .faq-footer-question {
+      padding: 10px 12px;
+    }
+    
+    .faq-footer-question-text {
+      font-size: 0.9rem;
+    }
+    
+    .faq-footer-answer {
+      padding: 10px 12px;
+    }
+    
+    .faq-footer-answer p {
+      font-size: 0.85rem;
+    }
+    
+    .faq-footer-show-more {
+      padding: 10px 15px;
+      font-size: 0.95rem;
+    }
+  }

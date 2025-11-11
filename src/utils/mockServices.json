@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "image": "/mocks/AgendaloBarber1.jpg",
+    "price": 25,
+    "title": "Barbería Estilo",
+    "description": "Barbería con los mejores cortes y servicios en el centro de la ciudad."
+  },
+  {
+    "id": 2,
+    "image": "/mocks/AgendaloSalonDeBelleza1.jpg",
+    "price": 45,
+    "title": "Salón Belleza Glam",
+    "description": "Salón de belleza con tratamientos faciales, manicura y pedicura profesional."
+  },
+  {
+    "id": 3,
+    "image": "/mocks/AgendaloPeluqueria1.jpg",
+    "price": 30,
+    "title": "Peluquería Moderna",
+    "description": "Peluquería con servicios de corte, peinado y coloración de cabello."
+  },
+  {
+    "id": 4,
+    "image": "/mocks/BodyPiercing1.png",
+    "price": 20,
+    "title": "Body Piercing Art",
+    "description": "Estudio de body piercing con profesionales certificados y técnicas seguras."
+  },
+  {
+    "id": 5,
+    "image": "/mocks/SalonDeEstetica1.jpg",
+    "price": 50,
+    "title": "Estética Renew",
+    "description": "Centro de estética con tratamientos de rejuvenecimiento y cuidado de la piel."
+  },
+  {
+    "id": 6,
+    "image": "/mocks/BarberiaElite1.png",
+    "price": 35,
+    "title": "Barbería Elite",
+    "description": "Barbería premium con servicios personalizados y productos de alta calidad."
+  },
+  {
+    "id": 7,
+    "image": "/mocks/SpaRelax1.png",
+    "price": 60,
+    "title": "Spa Relax",
+    "description": "Spa con masajes relajantes, tratamientos de aromaterapia y más."
+  },
+  {
+    "id": 8,
+    "image": "/mocks/EstudioDeUnias1.jpg",
+    "price": 40,
+    "title": "Estudio de Uñas",
+    "description": "Salón especializado en manicura y pedicura con diseños únicos y personalizados."
+  },
+  {
+    "id": 9,
+    "image": "/mocks/Depilacion.jpg",
+    "price": 55,
+    "title": "Centro de Depilación",
+    "description": "Centro especializado en depilación láser y cera con resultados garantizados."
+  },
+  {
+    "id": 10,
+    "image": "/mocks/Tatuajes.jpg",
+    "price": 70,
+    "title": "Tatuajes Arte",
+    "description": "Estudio de tatuajes con artistas profesionales y diseños personalizados."
+  }
+]

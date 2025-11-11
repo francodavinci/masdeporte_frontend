@@ -1,0 +1,50 @@
+.f-container{
+    justify-content: space-between;
+    border-top: .5px solid rgba(0,0,0,0.148)
+}
+.faq-link {
+    text-decoration: underline;
+    transition: opacity 0.3s ease;
+}
+.faq-link:hover {
+    opacity: 0.7;
+}
+.f-left{
+    gap: 1rem;
+}
+.f-menu{
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    font-weight: 500;
+}
+.f-links {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+@media (max-width: 768px) {
+    .f-container{
+        justify-content: center;
+    }
+    .f-container>div{
+        align-items: center!important;
+        text-align: center;
+    }
+    .f-right{
+        justify-content: center;
+    }
+}
+.logo-text {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--black);
+  background: linear-gradient(97.05deg, #4066ff 3.76%, #2949c6 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 1px;
+}
+@media (max-width: 768px) {
+  .logo-text {
+    font-size: 1.8rem;
+  }
+}

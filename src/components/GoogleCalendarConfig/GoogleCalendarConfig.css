@@ -1,0 +1,225 @@
+.google-calendar-config {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.gc-header {
+  margin-bottom: 30px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 15px;
+}
+
+.gc-header h2 {
+  color: #333;
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.gc-main {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px;
+}
+
+.google-calendar-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 30px;
+  gap: 20px;
+  border: 2px solid #e3f2fd;
+  transition: border 0.3s, background 0.3s;
+}
+
+.google-calendar-section.connected {
+  border: 2px solid #28a745;
+  background: #f6fff8;
+}
+
+.gc-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.gc-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #4285f4, #34a853, #fbbc05, #ea4335);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: white;
+  transition: transform 0.3s;
+}
+
+.gc-icon:hover {
+  transform: scale(1.05);
+}
+
+.gc-details h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.gc-details p {
+  margin: 5px 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.success-message {
+  color: #28a745;
+  font-weight: 500;
+  margin: 5px 0 0 0;
+}
+
+.loading-message {
+  color: #888;
+  font-style: italic;
+}
+
+.gc-status-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.gc-status-badge.active {
+  background: #e6f4ea;
+  color: #28a745;
+  font-weight: bold;
+  margin-top: 8px;
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 1rem;
+}
+
+.gc-connect-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: linear-gradient(45deg, #4285f4, #34a853);
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 180px;
+  justify-content: center;
+}
+
+.gc-connect-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(66, 133, 244, 0.3);
+}
+
+.gc-connect-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.gc-connect-btn.disconnect {
+  background: #dc3545;
+  color: white;
+}
+
+.gc-connect-btn.disconnect:hover {
+  background: #b52a37;
+}
+
+.gc-info-box {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-left: 4px solid #4285f4;
+}
+
+.gc-info-box h4 {
+  margin: 0 0 12px 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+.gc-info-box ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #666;
+}
+
+.gc-info-box li {
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+.gc-features-placeholder {
+  margin-top: 20px;
+  text-align: center;
+  color: #888;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.gc-features-placeholder h4 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.loading-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid #ffffff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.loading-spinner.small {
+  width: 14px;
+  height: 14px;
+  border-width: 1.5px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+  .gc-main {
+    padding: 20px 5px;
+  }
+  
+  .google-calendar-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .gc-connect-btn {
+    width: 100%;
+    min-width: auto;
+  }
+  
+  .gc-info {
+    width: 100%;
+  }
+}

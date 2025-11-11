@@ -1,0 +1,159 @@
+.c-container {
+  justify-content: space-between;
+}
+.c-container > div {
+  flex: 1;
+}
+.c-right {
+  width: 100%;
+}
+.c-left {
+  gap: 0.5rem;
+}
+.contactModes {
+  margin-top: 2rem;
+  gap: 1rem;
+}
+.contactModes .row {
+  gap: 1.5rem;
+}
+.mode {
+  width: 16rem;
+  padding: 1rem;
+  border: 0.8px solid rgba(128, 128, 128, 0.143);
+  border-radius: 5px;
+  gap: 1rem;
+  transition: all 300ms ease-in;
+}
+.mode .button {
+  width: 100%;
+  background: var(--lightBlue);
+  color: var(--blue);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.mode > :nth-child(1) {
+  width: 100%;
+  gap: 1.6rem;
+}
+.mode .detail .primaryText {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.mode:hover {
+  scale: 1.1;
+  box-shadow: var(--shadow);
+}
+
+.mode .button:hover {
+  background: var(--blue-gradient);
+  color: white;
+  scale: 0.8;
+}
+
+@media (max-width: 1024px) {
+  .c-container {
+    flex-direction: column;
+  }
+  .c-right {
+    justify-content: center;
+  }
+}
+@media (max-width: 1024px)
+{
+    .contactModes{
+        width: 100%;
+    }
+    .row{
+        flex-direction: column;
+        width: 100%;
+    }
+    .mode{
+        width: 100%;
+    }
+}
+/* Estilos para el formulario de contacto */
+/* Estilos para el formulario de contacto */
+/* Estilos para el formulario de contacto */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: white;
+  border-radius: 5px;
+  border: 3px solid rgba(120, 120, 120, 0.374);
+  padding: 1rem 1.5rem;
+  width: 100%;
+}
+
+.contact-form > input,
+.contact-form > textarea {
+  border: none;
+  outline: none;
+  padding: 0.75rem 1rem;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+  font-size: 1rem;
+  color: #333;
+}
+
+.contact-form > textarea {
+  resize: none;
+  height: 100px;
+}
+
+.contact-form > button {
+  background-color: #ffa500; /* Color de fondo del botón en estado normal */
+  color: white;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  font-size: 1rem;
+}
+
+.contact-form > button:hover {
+  background-color: #e67e22; /* Color del botón en estado hover */
+}
+
+/* Estilos para validación y errores */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.contact-form input.error,
+.contact-form textarea.error {
+  border: 2px solid #dc3545;
+  background-color: #fff5f5;
+}
+
+.error-message {
+  color: #dc3545;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-top: 0.25rem;
+}
+
+.contact-form button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.contact-form button:disabled:hover {
+  background-color: #6c757d;
+}
+
+/* Añadir media queries si es necesario para ajustar en pantallas móviles */
+@media (max-width: 640px) {
+  .contact-form {
+    width: 100%;
+  }
+}
+

@@ -1,0 +1,280 @@
+.map-explorer-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.map-explorer-container {
+  background: white;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 900px;
+  max-height: 90vh;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-50px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.map-explorer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: linear-gradient(135deg, #4066ff, #5b7cff);
+  color: white;
+}
+
+.map-explorer-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 0;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+}
+
+.close-button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.map-explorer-content {
+  padding: 2rem;
+  max-height: calc(90vh - 100px);
+  overflow-y: auto;
+}
+
+.map-loading,
+.map-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  text-align: center;
+}
+
+.map-loading p {
+  margin-top: 1rem;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.map-error p {
+  color: #e74c3c;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.no-location-info {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 4px solid #4066ff;
+}
+
+.no-location-info p {
+  color: #666;
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.retry-button {
+  background: linear-gradient(135deg, #4066ff, #5b7cff);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.retry-button:hover {
+  background: linear-gradient(135deg, #3555e6, #4a6bf0);
+  transform: translateY(-2px);
+}
+
+.map-wrapper {
+  position: relative;
+}
+
+.example-data-notice {
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.example-data-notice p {
+  margin: 0;
+  color: #856404;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.example-info {
+  color: #856404;
+  font-style: italic;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.companies-map {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.map-info {
+  margin-top: 1rem;
+  text-align: center;
+  color: #666;
+}
+
+.map-info p {
+  margin: 0.5rem 0;
+}
+
+.no-companies {
+  color: #e74c3c;
+  font-style: italic;
+}
+
+/* Estilos para los popups del mapa */
+.company-popup {
+  text-align: center;
+  min-width: 200px;
+}
+
+.company-popup h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.company-category {
+  margin: 0.25rem 0;
+  color: #4066ff;
+  font-weight: 500;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+}
+
+.company-address {
+  margin: 0.5rem 0;
+  color: #666;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.view-details-button {
+  background: linear-gradient(135deg, #4066ff, #5b7cff);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+
+.view-details-button:hover {
+  background: linear-gradient(135deg, #3555e6, #4a6bf0);
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .map-explorer-overlay {
+    padding: 0.5rem;
+  }
+
+  .map-explorer-container {
+    max-height: 95vh;
+    border-radius: 15px;
+  }
+
+  .map-explorer-header {
+    padding: 1rem 1.5rem;
+  }
+
+  .map-explorer-header h2 {
+    font-size: 1.3rem;
+  }
+
+  .map-explorer-content {
+    padding: 1rem;
+    max-height: calc(95vh - 80px);
+  }
+
+  .companies-map {
+    height: 400px !important;
+  }
+
+  .company-popup {
+    min-width: 180px;
+  }
+
+  .company-popup h3 {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .map-explorer-header {
+    padding: 0.75rem 1rem;
+  }
+
+  .map-explorer-header h2 {
+    font-size: 1.1rem;
+  }
+
+  .map-explorer-content {
+    padding: 0.75rem;
+  }
+
+  .companies-map {
+    height: 350px !important;
+  }
+} 
